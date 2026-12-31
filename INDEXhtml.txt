@@ -1,0 +1,809 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>珠珠藍林❤️臻寶旅行 — 2027 雅加達四天三夜暖心慢遊</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Noto Sans TC & Noto Serif TC -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@500;700;900&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        paper: '#FAF8F3',
+                        paperDark: '#F2EFE6',
+                        forest: '#3B5E4C',
+                        forestLight: '#EBF1ED',
+                        terracotta: '#D97757',
+                        terracottaLight: '#FBEFE9',
+                        wood: '#8C6A4A',
+                        ink: '#2F2E2C',
+                        inkSoft: '#635F5A'
+                    },
+                    fontFamily: {
+                        sans: ['"Noto Sans TC"', 'sans-serif'],
+                        serif: ['"Noto Serif TC"', 'serif'],
+                    },
+                    boxShadow: {
+                        'soft': '0 8px 24px -6px rgba(59, 94, 76, 0.08), 0 2px 6px -1px rgba(0,0,0,0.03)',
+                        'card': '0 4px 16px -4px rgba(140, 106, 74, 0.09)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* 日系暖紙紋理背景 */
+        body {
+            background-color: #FAF8F3;
+            color: #2F2E2C;
+            background-image: radial-gradient(rgba(140, 106, 74, 0.08) 1px, transparent 1px);
+            background-size: 20px 20px;
+        }
+
+        /* 隱藏橫向卷軸但保留滑動功能 */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+
+        /* 手繪格線筆記本效果 */
+        .memo-paper {
+            background-color: #FFFDF9;
+            background-image: linear-gradient(transparent 31px, #E8E2D5 32px);
+            background-size: 100% 32px;
+            line-height: 32px;
+        }
+
+        /* 核取方塊平滑動畫 */
+        .custom-checkbox:checked + div svg {
+            stroke-dashoffset: 0;
+        }
+        .check-svg {
+            stroke-dasharray: 24;
+            stroke-dashoffset: 24;
+            transition: stroke-dashoffset 0.25s ease-in-out;
+        }
+
+        /* 分頁切換淡入 */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(8px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fade-in {
+            animation: fadeIn 0.35s ease-out forwards;
+        }
+
+        /* 膠帶裝飾感 */
+        .washi-tape {
+            background-color: rgba(217, 119, 87, 0.22);
+            box-shadow: 0 1px 2px rgba(0,0,0,0.04);
+            backdrop-filter: blur(2px);
+        }
+    </style>
+</head>
+<body class="font-sans antialiased selection:bg-terracotta/20 selection:text-forest">
+
+    <!-- 浮動頂部導覽列 -->
+    <nav class="sticky top-0 z-50 bg-paper/90 backdrop-blur-md border-b border-wood/15 transition-all">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6">
+            <div class="flex items-center justify-between h-14 sm:h-16">
+                <a href="#hero" class="flex items-center gap-2 text-forest font-serif font-bold text-sm sm:text-base whitespace-nowrap">
+                    <span class="text-lg">🌿</span>
+                    <span>珠珠藍林❤️臻寶</span>
+                </a>
+                <div class="flex items-center gap-1 sm:gap-2 overflow-x-auto no-scrollbar py-1 ml-2">
+                    <a href="#prep" class="px-2.5 sm:px-3 py-1.5 rounded-full text-xs sm:text-sm font-medium text-inkSoft hover:text-forest hover:bg-forestLight transition whitespace-nowrap">航班清單</a>
+                    <a href="#hotel" class="px-2.5 sm:px-3 py-1.5 rounded-full text-xs sm:text-sm font-medium text-inkSoft hover:text-forest hover:bg-forestLight transition whitespace-nowrap">飯店資訊</a>
+                    <a href="#itinerary" class="px-2.5 sm:px-3 py-1.5 rounded-full text-xs sm:text-sm font-medium text-inkSoft hover:text-forest hover:bg-forestLight transition whitespace-nowrap">每日行程</a>
+                    <a href="#souvenirs" class="px-2.5 sm:px-3 py-1.5 rounded-full text-xs sm:text-sm font-medium text-inkSoft hover:text-forest hover:bg-forestLight transition whitespace-nowrap">伴手禮</a>
+                    <a href="#memo" class="px-2.5 sm:px-3 py-1.5 rounded-full text-xs sm:text-sm font-medium text-inkSoft hover:text-forest hover:bg-forestLight transition whitespace-nowrap">實用備忘</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 1. 封面 Hero 區 -->
+    <header id="hero" class="relative overflow-hidden pt-10 pb-14 sm:pt-16 sm:pb-20 px-4">
+        <div class="max-w-4xl mx-auto">
+            <div class="relative bg-[#FFFDF8] border border-wood/20 rounded-[2rem] shadow-soft p-7 sm:p-12 md:p-14 text-center overflow-hidden">
+                <!-- 手繪感紙膠帶裝飾 -->
+                <div class="washi-tape absolute -top-3 left-1/2 -translate-x-1/2 w-28 h-7 rotate-[-2deg] rounded-sm"></div>
+                
+                <!-- 角落手繪植物 SVG -->
+                <svg class="hidden sm:block absolute top-6 left-6 w-16 h-16 text-forest/20" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                    <path d="M12 52C20 32 36 20 52 12M24 38C18 32 16 24 22 18M34 28C42 28 48 32 48 40M28 44C34 46 42 44 44 36"/>
+                </svg>
+                <svg class="hidden sm:block absolute bottom-6 right-6 w-16 h-16 text-terracotta/25" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                    <circle cx="32" cy="32" r="20" stroke-dasharray="4 6"/>
+                    <path d="M32 18V46M18 32H46"/>
+                </svg>
+
+                <!-- 日期徽章 -->
+                <div class="inline-flex flex-wrap items-center justify-center gap-2 mb-5">
+                    <span class="px-3.5 py-1.5 rounded-full bg-forestLight text-forest text-xs sm:text-sm font-medium tracking-wide">
+                        📅 2027/1/8（週四）– 1/11（週日）
+                    </span>
+                    <span class="px-3.5 py-1.5 rounded-full bg-terracottaLight text-terracotta text-xs sm:text-sm font-medium tracking-wide">
+                        👨‍👩‍👧‍👦 5 人家族慢遊
+                    </span>
+                    <span class="px-3.5 py-1.5 rounded-full bg-paperDark text-wood text-xs sm:text-sm font-medium tracking-wide">
+                        ☔ 雨季零狼狽避雨路線
+                    </span>
+                </div>
+
+                <!-- 主副標題 -->
+                <h1 class="font-serif text-3xl sm:text-5xl md:text-6xl font-black text-forest tracking-tight leading-tight mb-4">
+                    珠珠藍林<span class="text-terracotta inline-block mx-1">❤️</span>臻寶旅行
+                </h1>
+                <p class="font-serif text-lg sm:text-2xl text-wood font-medium mb-6">
+                    2027 雅加達・四天三夜暖心慢遊手冊
+                </p>
+                <p class="max-w-xl mx-auto text-sm sm:text-base text-inkSoft leading-relaxed mb-8">
+                    放慢腳步、優雅避雨，串聯百年殖民古蹟、頂級印尼美饌與直通商場的舒適住宿。這是一本專為家人準備的輕巧旅遊誌。
+                </p>
+
+                <!-- 快速導覽按鈕 -->
+                <div class="flex flex-wrap justify-center gap-2.5 sm:gap-3">
+                    <a href="#prep" class="px-4 py-2.5 rounded-full bg-forest text-white text-sm font-medium shadow-sm hover:bg-forest/90 active:scale-95 transition">
+                        ✈️ 航班與清單
+                    </a>
+                    <a href="#hotel" class="px-4 py-2.5 rounded-full bg-white border border-forest/25 text-forest text-sm font-medium hover:bg-forestLight active:scale-95 transition">
+                        🏨 飯店資訊
+                    </a>
+                    <a href="#itinerary" class="px-4 py-2.5 rounded-full bg-terracotta text-white text-sm font-medium shadow-sm hover:bg-terracotta/90 active:scale-95 transition">
+                        🗓️ 每日行程
+                    </a>
+                    <a href="#souvenirs" class="px-4 py-2.5 rounded-full bg-white border border-wood/30 text-wood text-sm font-medium hover:bg-paperDark active:scale-95 transition">
+                        🎁 伴手禮推薦
+                    </a>
+                    <a href="#memo" class="px-4 py-2.5 rounded-full bg-white border border-wood/30 text-wood text-sm font-medium hover:bg-paperDark active:scale-95 transition">
+                        📝 實用備忘
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-5xl mx-auto px-4 sm:px-6 space-y-16 sm:space-y-24 pb-20">
+
+        <!-- 2. 行前總覽與飛航資訊 -->
+        <section id="prep" class="scroll-mt-20">
+            <div class="flex items-center gap-3 mb-6">
+                <span class="w-10 h-10 rounded-2xl bg-forestLight text-forest flex items-center justify-center text-xl shadow-sm">✈️</span>
+                <div>
+                    <h2 class="font-serif text-2xl sm:text-3xl font-bold text-forest">行前總覽與飛航資訊</h2>
+                    <p class="text-xs sm:text-sm text-inkSoft mt-0.5">Flight Info & Pre-departure Checklist</p>
+                </div>
+            </div>
+
+            <!-- 航班卡片對照 -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6 mb-8">
+                <!-- 去程 -->
+                <div class="bg-white rounded-3xl p-5 sm:p-6 border border-wood/15 shadow-card relative overflow-hidden">
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="px-3 py-1 rounded-full bg-forestLight text-forest text-xs font-bold">去程 • 1/8 (週四)</span>
+                        <span class="px-3 py-1 rounded-full bg-paperDark text-wood text-xs font-bold">豪華經濟艙</span>
+                    </div>
+                    <div class="flex items-center justify-between gap-2 my-3">
+                        <div class="text-center">
+                            <div class="text-2xl sm:text-3xl font-serif font-bold text-ink">09:00</div>
+                            <div class="text-xs sm:text-sm font-medium text-inkSoft mt-1">TPE 桃園</div>
+                        </div>
+                        <div class="flex-1 flex flex-col items-center px-2">
+                            <span class="text-xs font-bold text-forest mb-1">長榮 BR237</span>
+                            <div class="w-full h-[2px] bg-wood/20 relative flex items-center justify-center">
+                                <span class="bg-white px-1.5 text-terracotta text-sm">✈</span>
+                            </div>
+                            <span class="text-[11px] text-inkSoft mt-1">直飛 • 航廈 T3</span>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-2xl sm:text-3xl font-serif font-bold text-ink">13:25</div>
+                            <div class="text-xs sm:text-sm font-medium text-inkSoft mt-1">CGK 雅加達</div>
+                        </div>
+                    </div>
+                    <p class="text-xs text-inkSoft bg-paper rounded-2xl p-3 mt-4 leading-relaxed">
+                        💡 報到提醒：使用一般報到櫃檯與安檢通道；抵達 CGK 第 3 航廈後，持晶片護照與 e-VOA 可直接走 <strong class="text-forest">Autogate 自動通關</strong>。
+                    </p>
+                </div>
+
+                <!-- 回程 -->
+                <div class="bg-white rounded-3xl p-5 sm:p-6 border border-terracotta/30 shadow-card relative overflow-hidden">
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="px-3 py-1 rounded-full bg-terracottaLight text-terracotta text-xs font-bold">回程 • 1/11 (週日)</span>
+                        <span class="px-3 py-1 rounded-full bg-terracotta text-white text-xs font-bold">✨ 商務艙</span>
+                    </div>
+                    <div class="flex items-center justify-between gap-2 my-3">
+                        <div class="text-center">
+                            <div class="text-2xl sm:text-3xl font-serif font-bold text-ink">14:40</div>
+                            <div class="text-xs sm:text-sm font-medium text-inkSoft mt-1">CGK 雅加達</div>
+                        </div>
+                        <div class="flex-1 flex flex-col items-center px-2">
+                            <span class="text-xs font-bold text-terracotta mb-1">長榮 BR238</span>
+                            <div class="w-full h-[2px] bg-terracotta/30 relative flex items-center justify-center">
+                                <span class="bg-white px-1.5 text-terracotta text-sm">✈</span>
+                            </div>
+                            <span class="text-[11px] text-inkSoft mt-1">航廈 T3 • 直飛</span>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-2xl sm:text-3xl font-serif font-bold text-ink">21:00</div>
+                            <div class="text-xs sm:text-sm font-medium text-inkSoft mt-1">TPE 桃園</div>
+                        </div>
+                    </div>
+                    <p class="text-xs text-inkSoft bg-terracottaLight/60 rounded-2xl p-3 mt-4 leading-relaxed">
+                        ✨ 尊榮禮遇：可享 <strong class="text-terracotta">專屬報到櫃檯、優先安檢通關、機場貴賓室候機</strong>。建議至少提前 3 小時抵達機場從容辦理。
+                    </p>
+                </div>
+            </div>
+
+            <!-- 互動式行前準備清單 -->
+            <div class="bg-white rounded-3xl p-5 sm:p-8 border border-wood/15 shadow-card">
+                <div class="flex flex-wrap items-center justify-between gap-3 mb-5">
+                    <div>
+                        <h3 class="font-serif text-lg sm:text-xl font-bold text-forest">📋 互動式行前準備清單</h3>
+                        <p class="text-xs text-inkSoft mt-0.5">點擊即可打勾，進度會自動保存在這支手機／電腦裡</p>
+                    </div>
+                    <span id="checklist-progress" class="px-3 py-1 rounded-full bg-forestLight text-forest text-xs font-bold">
+                        已完成 0 / 5
+                    </span>
+                </div>
+
+                <div class="space-y-3" id="checklist-container">
+                    <!-- JS 動態渲染清單項目 -->
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. 下榻飯店資訊 -->
+        <section id="hotel" class="scroll-mt-20">
+            <div class="flex items-center gap-3 mb-6">
+                <span class="w-10 h-10 rounded-2xl bg-terracottaLight text-terracotta flex items-center justify-center text-xl shadow-sm">🏨</span>
+                <div>
+                    <h2 class="font-serif text-2xl sm:text-3xl font-bold text-forest">下榻飯店資訊</h2>
+                    <p class="text-xs sm:text-sm text-inkSoft mt-0.5">Hotel Indonesia Kempinski Jakarta</p>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-[2rem] border border-wood/15 shadow-soft overflow-hidden">
+                <!-- 飯店標題橫幅 -->
+                <div class="bg-forest text-white p-6 sm:p-8 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                    <div>
+                        <span class="inline-block px-3 py-1 rounded-full bg-white/15 text-xs font-medium mb-2">📍 雅加達市中心・大圓環核心</span>
+                        <h3 class="font-serif text-2xl sm:text-3xl font-bold">雅加達凱賓斯基酒店</h3>
+                        <p class="text-white/80 text-sm mt-1">Hotel Indonesia Kempinski Jakarta</p>
+                    </div>
+                    <div class="flex gap-3 text-center">
+                        <div class="bg-white/10 backdrop-blur rounded-2xl px-4 py-2.5">
+                            <div class="text-[11px] text-white/75">入住 Check-in</div>
+                            <div class="text-lg font-bold font-serif">15:00</div>
+                        </div>
+                        <div class="bg-white/10 backdrop-blur rounded-2xl px-4 py-2.5">
+                            <div class="text-[11px] text-white/75">退房 Check-out</div>
+                            <div class="text-lg font-bold font-serif">12:00</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 實用亮點卡片 -->
+                <div class="p-6 sm:p-8 grid grid-cols-1 md:grid-cols-3 gap-5">
+                    <div class="bg-paper rounded-3xl p-5 border border-wood/10">
+                        <div class="text-2xl mb-2.5">🛍️</div>
+                        <h4 class="font-serif font-bold text-forest text-base mb-1.5">電梯直通巨型商場</h4>
+                        <p class="text-sm text-inkSoft leading-relaxed">
+                            飯店連通東南亞頂級商場 <strong class="text-ink">Grand Indonesia (GI)</strong>，1 月雨季完全免淋雨，下樓就能逛街、吃飯、採買伴手禮與按摩。
+                        </p>
+                    </div>
+
+                    <div class="bg-paper rounded-3xl p-5 border border-wood/10">
+                        <div class="text-2xl mb-2.5">💱</div>
+                        <h4 class="font-serif font-bold text-forest text-base mb-1.5">換錢所速查：Dua Sisi</h4>
+                        <p class="text-sm text-inkSoft leading-relaxed">
+                            位於 <strong class="text-ink">GI 西棟 (West Mall) LG 樓</strong>，每日 10:00–22:00 營業。明碼標價，可直接用台幣現鈔或無摺痕美金大鈔兌換印尼盾。
+                        </p>
+                    </div>
+
+                    <div class="bg-paper rounded-3xl p-5 border border-wood/10">
+                        <div class="text-2xl mb-2.5">🌿</div>
+                        <h4 class="font-serif font-bold text-forest text-base mb-1.5">館內放鬆設施</h4>
+                        <p class="text-sm text-inkSoft leading-relaxed">
+                            傍晚可至<strong class="text-ink">行政酒廊 (Happy Hour)</strong> 小酌休憩；午後雨天則推薦留在館內預約 <strong class="text-ink">Kempinski The Spa</strong> 享受頂級芳療。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. 每日行程表 -->
+        <section id="itinerary" class="scroll-mt-20">
+            <div class="flex flex-wrap items-end justify-between gap-4 mb-6">
+                <div class="flex items-center gap-3">
+                    <span class="w-10 h-10 rounded-2xl bg-forestLight text-forest flex items-center justify-center text-xl shadow-sm">🗓️</span>
+                    <div>
+                        <h2 class="font-serif text-2xl sm:text-3xl font-bold text-forest">每日行程表</h2>
+                        <p class="text-xs sm:text-sm text-inkSoft mt-0.5">點擊切換天數，或展開查看完整四天路線</p>
+                    </div>
+                </div>
+                <button id="toggle-all-days" class="px-4 py-2 rounded-full bg-white border border-forest/30 text-forest text-xs sm:text-sm font-medium hover:bg-forestLight transition">
+                    展開全部行程
+                </button>
+            </div>
+
+            <!-- Day 分頁標籤 -->
+            <div class="flex gap-2 overflow-x-auto no-scrollbar pb-2 mb-6" id="day-tabs">
+                <button data-day="1" class="day-tab active flex-shrink-0 px-5 py-2.5 rounded-full text-sm font-bold bg-forest text-white shadow-sm transition">Day 1｜1/8 (四)</button>
+                <button data-day="2" class="day-tab flex-shrink-0 px-5 py-2.5 rounded-full text-sm font-bold bg-white text-inkSoft border border-wood/20 hover:bg-forestLight transition">Day 2｜1/9 (五)</button>
+                <button data-day="3" class="day-tab flex-shrink-0 px-5 py-2.5 rounded-full text-sm font-bold bg-white text-inkSoft border border-wood/20 hover:bg-forestLight transition">Day 3｜1/10 (六)</button>
+                <button data-day="4" class="day-tab flex-shrink-0 px-5 py-2.5 rounded-full text-sm font-bold bg-white text-inkSoft border border-wood/20 hover:bg-forestLight transition">Day 4｜1/11 (日)</button>
+            </div>
+
+            <!-- 行程時間軸容器 -->
+            <div id="itinerary-content" class="space-y-8">
+                <!-- JS 動態渲染行程 -->
+            </div>
+        </section>
+
+        <!-- 5. 伴手禮與質感選物推薦 -->
+        <section id="souvenirs" class="scroll-mt-20">
+            <div class="flex items-center gap-3 mb-3">
+                <span class="w-10 h-10 rounded-2xl bg-terracottaLight text-terracotta flex items-center justify-center text-xl shadow-sm">🎁</span>
+                <div>
+                    <h2 class="font-serif text-2xl sm:text-3xl font-bold text-forest">伴手禮與質感選物推薦</h2>
+                    <p class="text-xs sm:text-sm text-inkSoft mt-0.5">特別挑選「不愛過甜口味」與選品店等級工藝</p>
+                </div>
+            </div>
+
+            <div class="inline-flex items-center gap-2 px-4 py-2 rounded-2xl bg-terracottaLight/80 text-terracotta text-xs sm:text-sm font-bold mb-6">
+                <span>✨ 不愛過甜口味首選！鹹香、醇厚、天然材質一次收齊</span>
+            </div>
+
+            <!-- 分類篩選按鈕 -->
+            <div class="flex flex-wrap gap-2 mb-6" id="souvenir-filters">
+                <button data-filter="all" class="filter-btn active px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-forest text-white transition">全部</button>
+                <button data-filter="snack" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-white text-inkSoft border border-wood/20 hover:bg-forestLight transition">鹹食零嘴</button>
+                <button data-filter="coffee" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-white text-inkSoft border border-wood/20 hover:bg-forestLight transition">咖啡與黑巧</button>
+                <button data-filter="spice" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-white text-inkSoft border border-wood/20 hover:bg-forestLight transition">料理香料</button>
+                <button data-filter="craft" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-white text-inkSoft border border-wood/20 hover:bg-forestLight transition">服飾居家選物</button>
+            </div>
+
+            <!-- 伴手禮卡片網格 -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 mb-10" id="souvenir-grid">
+                <!-- JS 動態渲染伴手禮 -->
+            </div>
+
+            <!-- 免淋雨採買地點卡片 -->
+            <div class="bg-paperDark/70 rounded-3xl p-5 sm:p-7 border border-wood/15">
+                <h3 class="font-serif text-lg font-bold text-forest mb-4 flex items-center gap-2">
+                    <span>📍</span> 免淋雨採買地點推薦
+                </h3>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 text-sm">
+                    <div class="bg-white rounded-2xl p-4 border border-wood/10">
+                        <div class="font-bold text-forest mb-1">1. GI 地下一樓超市（FoodHall / Ranch Market）</div>
+                        <p class="text-xs text-inkSoft leading-relaxed">凱賓斯基下樓即達。咖啡濾掛、天貝脆片、香酥花生與香料調理包一次買齊。</p>
+                    </div>
+                    <div class="bg-white rounded-2xl p-4 border border-wood/10">
+                        <div class="font-bold text-forest mb-1">2. Alun Alun Indonesia（GI 西棟 3 樓）</div>
+                        <p class="text-xs text-inkSoft leading-relaxed">精品級印尼選物百貨，聚集 Sejauh Mata Memandang、Tenun 織布、柚木餐具與 Krakakoa 黑巧。</p>
+                    </div>
+                    <div class="bg-white rounded-2xl p-4 border border-wood/10">
+                        <div class="font-bold text-forest mb-1">3. Plaza Indonesia SOGO</div>
+                        <p class="text-xs text-inkSoft leading-relaxed">大圓環對面（可走地下連通道），適合挑選高質感服飾與現代居家香氛器皿。</p>
+                    </div>
+                    <div class="bg-white rounded-2xl p-4 border border-wood/10">
+                        <div class="font-bold text-forest mb-1">4. Dia.Lo.Gue Artspace（南雅加達 Kemang）</div>
+                        <p class="text-xs text-inkSoft leading-relaxed">結合藝術展覽與設計選物的文創空間，專售新銳設計師限量器物與插畫周邊。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. 旅途備忘錄與實用速查 -->
+        <section id="memo" class="scroll-mt-20">
+            <div class="flex items-center gap-3 mb-6">
+                <span class="w-10 h-10 rounded-2xl bg-forestLight text-forest flex items-center justify-center text-xl shadow-sm">📝</span>
+                <div>
+                    <h2 class="font-serif text-2xl sm:text-3xl font-bold text-forest">旅途備忘錄與實用速查</h2>
+                    <p class="text-xs sm:text-sm text-inkSoft mt-0.5">Ordering Cheat Sheet, Tips & Personal Memo</p>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-8">
+                <!-- 兩大名店必點菜色小抄 -->
+                <div class="bg-white rounded-3xl p-6 border border-wood/15 shadow-card">
+                    <h3 class="font-serif text-lg font-bold text-forest mb-4">🍽️ 兩大名店必點菜色小抄</h3>
+                    
+                    <div class="mb-5">
+                        <div class="inline-block px-3 py-1 rounded-full bg-forestLight text-forest text-xs font-bold mb-2.5">Plataran Menteng（百年殖民豪宅）</div>
+                        <ul class="space-y-2 text-sm">
+                            <li class="flex justify-between gap-2 pb-1.5 border-b border-dashed border-wood/20">
+                                <span class="font-medium text-ink">Nasi Tiga Warna</span>
+                                <span class="text-inkSoft">印尼三色飯</span>
+                            </li>
+                            <li class="flex justify-between gap-2 pb-1.5 border-b border-dashed border-wood/20">
+                                <span class="font-medium text-ink">Bola-Bola Cokro</span>
+                                <span class="text-inkSoft">黃金酥炸肉丸</span>
+                            </li>
+                            <li class="flex justify-between gap-2 pb-1.5 border-b border-dashed border-wood/20">
+                                <span class="font-medium text-ink">Bakwan Jagung</span>
+                                <span class="text-inkSoft">酥炸甜玉米餅</span>
+                            </li>
+                            <li class="flex justify-between gap-2 pb-1.5 border-b border-dashed border-wood/20">
+                                <span class="font-medium text-ink">Rendang Sapi</span>
+                                <span class="text-inkSoft">巴東慢燉牛肉</span>
+                            </li>
+                            <li class="flex justify-between gap-2">
+                                <span class="font-medium text-ink">Sop Buntut</span>
+                                <span class="text-inkSoft">清燉牛尾湯</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div>
+                        <div class="inline-block px-3 py-1 rounded-full bg-terracottaLight text-terracotta text-xs font-bold mb-2.5">Kaum Jakarta（當代熱帶藝文）</div>
+                        <ul class="space-y-2 text-sm">
+                            <li class="flex justify-between gap-2 pb-1.5 border-b border-dashed border-wood/20">
+                                <span class="font-medium text-ink">Sate Maranggi</span>
+                                <span class="text-inkSoft">炭火和牛沙爹</span>
+                            </li>
+                            <li class="flex justify-between gap-2 pb-1.5 border-b border-dashed border-wood/20">
+                                <span class="font-medium text-ink">Bebek Betutu</span>
+                                <span class="text-inkSoft">蕉葉燻烤鴨</span>
+                            </li>
+                            <li class="flex justify-between gap-2">
+                                <span class="font-medium text-ink">Udang Bakar</span>
+                                <span class="text-inkSoft">炭烤鮮蝦</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- 雨季出行、小費與換匯速查 -->
+                <div class="bg-white rounded-3xl p-6 border border-wood/15 shadow-card flex flex-col justify-between space-y-5">
+                    <div>
+                        <h3 class="font-serif text-lg font-bold text-forest mb-4">☔ 雨季出行、安全與換匯速查</h3>
+                        <ul class="space-y-3.5 text-sm text-inkSoft leading-relaxed">
+                            <li class="flex items-start gap-2.5">
+                                <span class="text-base mt-0.5">🚗</span>
+                                <span><strong class="text-ink">機場交通時間預留：</strong>1 月雨季遇暴雨易積水塞車，專車建議提早預留 <strong class="text-terracotta">4–4.5 小時</strong>，或啟動備案改搭 <strong class="text-forest">BNI City 機場快線</strong>（46 分鐘直達）。市區叫車推薦 Grab / Bluebird。</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <span class="text-base mt-0.5">🛡️</span>
+                                <span><strong class="text-ink">安全與安檢提醒：</strong>避開國會大廈與獨立廣場周邊陳抗熱區。頂級飯店（含凱賓斯基）皆設有嚴格車輛底盤與大廳 X 光安檢，內部環境非常安全。</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <span class="text-base mt-0.5">💵</span>
+                                <span><strong class="text-ink">匯率心算參考：</strong>約 <strong class="text-forest">IDR 500,000 ≈ NT$ 900</strong>（可粗估去除三個零後乘以 1.8）。</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <span class="text-base mt-0.5">🤝</span>
+                                <span><strong class="text-ink">常見小費參考：</strong>行李員／房務每次約 <strong class="text-ink">IDR 20,000–50,000</strong>，換錢時記得請櫃檯拆換部分小鈔。</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 互動式旅途隨手筆記 -->
+            <div class="bg-white rounded-3xl p-6 sm:p-8 border border-wood/15 shadow-card relative overflow-hidden">
+                <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
+                    <div>
+                        <h3 class="font-serif text-lg sm:text-xl font-bold text-forest">✏️ 旅途隨手筆記（Memo）</h3>
+                        <p class="text-xs text-inkSoft mt-0.5">記錄想買的東西、訂位代號或家人的叮嚀（自動儲存於裝置）</p>
+                    </div>
+                    <button id="clear-memos" class="px-3 py-1.5 rounded-full text-xs font-medium text-inkSoft hover:text-terracotta hover:bg-terracottaLight transition">
+                        清除全部筆記
+                    </button>
+                </div>
+
+                <div class="flex gap-2 mb-4">
+                    <input id="memo-input" type="text" placeholder="輸入一則隨手筆記，按新增..." 
+                        class="flex-1 px-4 py-2.5 rounded-2xl border border-wood/25 bg-paper focus:outline-none focus:ring-2 focus:ring-forest/30 text-sm">
+                    <button id="add-memo-btn" class="px-5 py-2.5 rounded-2xl bg-forest text-white text-sm font-bold hover:bg-forest/90 active:scale-95 transition whitespace-nowrap">
+                        新增
+                    </button>
+                </div>
+
+                <div class="memo-paper rounded-2xl border border-wood/20 p-4 min-h-[160px]" id="memo-list">
+                    <!-- JS 動態渲染筆記 -->
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- 頁尾 -->
+    <footer class="border-t border-wood/15 bg-paperDark/60 py-8 text-center px-4">
+        <p class="font-serif text-forest font-bold text-sm mb-1">珠珠藍林❤️臻寶旅行 — 2027 雅加達四天三夜暖心慢遊</p>
+        <p class="text-xs text-inkSoft">Wish our family a joyful, dry, and unforgettable journey in Jakarta! 🌿</p>
+    </footer>
+
+    <!-- 自訂提示框（取代 alert/confirm） -->
+    <div id="toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 px-5 py-2.5 rounded-full bg-forest text-white text-sm font-medium shadow-lg opacity-0 pointer-events-none transition-all duration-300">
+        已儲存
+    </div>
+
+    <script>
+        // ===========================
+        // 1. 互動式行前準備清單資料與邏輯
+        // ===========================
+        const checklistItems = [
+            { id: 'evoa', text: 'e-VOA 電子簽證（evisa.imigrasi.go.id，出發前 1–2 週申辦 B1 觀光簽證）' },
+            { id: 'arrival', text: 'All Indonesia 入境卡（allindonesia.imigrasi.go.id，出發前 3 天內免費填寫，存 QR Code）' },
+            { id: 'passport', text: '護照效期確認（6 個月以上）與 2:3 白底大頭照電子檔' },
+            { id: 'clothes', text: '輕便雨具、薄外套與長袖長褲（參觀伊斯蒂克拉爾清真寺用）' },
+            { id: 'cash', text: '2013 年後新版無摺痕百元美金（$100）或新台幣現鈔（當地換匯用）' }
+        ];
+
+        const CHECKLIST_KEY = 'jakarta_2027_checklist';
+
+        function loadChecklist() {
+            const saved = JSON.parse(localStorage.getItem(CHECKLIST_KEY) || '{}');
+            const container = document.getElementById('checklist-container');
+            container.innerHTML = '';
+            let doneCount = 0;
+
+            checklistItems.forEach(item => {
+                const isChecked = !!saved[item.id];
+                if (isChecked) doneCount++;
+
+                const label = document.createElement('label');
+                label.className = `flex items-start gap-3.5 p-3.5 sm:p-4 rounded-2xl border cursor-pointer transition select-none ${
+                    isChecked ? 'bg-forestLight/60 border-forest/25' : 'bg-paper border-wood/15 hover:border-forest/30'
+                }`;
+                label.innerHTML = `
+                    <input type="checkbox" data-id="${item.id}" class="custom-checkbox sr-only" ${isChecked ? 'checked' : ''}>
+                    <div class="w-6 h-6 mt-0.5 rounded-lg border-2 flex items-center justify-center flex-shrink-0 transition ${
+                        isChecked ? 'bg-forest border-forest' : 'bg-white border-wood/30'
+                    }">
+                        <svg class="check-svg w-3.5 h-3.5 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="20 6 9 17 4 12"></polyline>
+                        </svg>
+                    </div>
+                    <span class="text-sm leading-relaxed ${isChecked ? 'text-inkSoft line-through' : 'text-ink font-medium'}">${item.text}</span>
+                `;
+                container.appendChild(label);
+            });
+
+            document.getElementById('checklist-progress').textContent = `已完成 ${doneCount} / ${checklistItems.length}`;
+
+            container.querySelectorAll('input[type="checkbox"]').forEach(cb => {
+                cb.addEventListener('change', (e) => {
+                    const current = JSON.parse(localStorage.getItem(CHECKLIST_KEY) || '{}');
+                    current[e.target.dataset.id] = e.target.checked;
+                    localStorage.setItem(CHECKLIST_KEY, JSON.stringify(current));
+                    loadChecklist();
+                });
+            });
+        }
+
+        // ===========================
+        // 2. 每日行程資料與分頁切換
+        // ===========================
+        const itineraryData = [
+            {
+                day: 1,
+                title: 'Day 1｜1/8（週四）：啟程雅加達・初探大圓環',
+                events: [
+                    { time: '06:00–09:00', title: '台北出發 → 桃園機場報到', desc: '從容前往桃園機場，辦理長榮登機手續。', tag: '交通' },
+                    { time: '09:00–13:25', title: '長榮 BR237 飛往雅加達', desc: '搭乘豪華經濟艙，抵達蘇加諾-哈達機場第 3 航廈。', tag: '航班' },
+                    { time: '13:25–16:00', title: '專車接機 → 凱賓斯基入住', desc: '持晶片護照與 e-VOA 走 Autogate 自動通關，搭乘專車直達飯店。', tag: '免淋雨' },
+                    { time: '16:00–17:00', title: 'GI 商場換匯（Dua Sisi）與超市採買', desc: '室內連通至 GI 西棟 LG 樓換匯（記得拆小鈔），順逛超市買零食飲料。', tag: '室內' },
+                    { time: '18:00–19:00', title: '行政酒廊 Happy Hour', desc: '在飯店享用傍晚開胃小點與飲品，悠閒歇息。', tag: '放鬆' },
+                    { time: '20:00–21:00', title: 'Kokuo 按摩（GI 東棟 5 樓）', desc: '首推 Signature Massage & Reflexology（招牌全身無油指壓＋足底按摩），舒緩搭機疲勞。', tag: '室內' }
+                ]
+            },
+            {
+                day: 2,
+                title: 'Day 2｜1/9（週五）：巴達維亞殖民老城・藝文美饌',
+                events: [
+                    { time: '08:30–10:00', title: '飯店豐盛自助早餐', desc: '享用現做印尼傳統料理與國際百匯早餐。', tag: '美食' },
+                    { time: '10:00–12:30', title: '巴達維亞老城區（Kota Tua）', desc: '趁上午晴朗走訪法塔西拉廣場：雅加達歷史博物館、Wayang 皮影戲博物館、印尼銀行博物館（三大冷氣館）。', tag: '室內' },
+                    { time: '12:00–13:30', title: 'Café Batavia 百年殖民咖啡館午餐', desc: '在 19 世紀古蹟吊扇下品嚐印尼料理，悠閒躲避正午陣雨。', tag: '雨季避雨' },
+                    { time: '14:00–17:00', title: '午後休息 ／ 雨季室內備案', desc: '可回飯店午休，或依體力自由選擇：備案 A「印尼國家美術館」、備案 B「Plaza Indonesia 或 GI 西棟 3 樓 Alun Alun Indonesia」。', tag: '彈性備案' },
+                    { time: '17:00–18:00', title: '行政酒廊 Happy Hour', desc: '傍晚小酌休憩、整理儀容。', tag: '放鬆' },
+                    { time: '18:30–20:00', title: 'Kaum Jakarta 晚餐', desc: '位於 Menteng 區的當代熱帶藝文空間，以現代精緻手法演繹印尼各島古法料理。', tag: '必吃美食' },
+                    { time: '20:00–22:00', title: '晚間彈性備案', desc: '想看夜景可去隔壁 Skye Bar（懼高可略過），或回商場補做按摩。', tag: '彈性備案' }
+                ]
+            },
+            {
+                day: 3,
+                title: 'Day 3｜1/10（週六）：雙宗教建築奇觀・百年莊園午宴',
+                events: [
+                    { time: '08:30–10:00', title: '飯店悠閒早餐', desc: '享受週末晨光，準備出發參觀雙地標。', tag: '美食' },
+                    { time: '10:00–12:30', title: '聖母升天主教座堂 & 伊斯蒂克拉爾清真寺', desc: '對街相望的雙宗教建築奇觀，展現印尼多元包容（清真寺參觀請著長袖長褲）。', tag: '文化地標' },
+                    { time: '12:30–14:00', title: 'Plataran Menteng 午餐', desc: '百年荷蘭殖民三層樓白色豪宅，已備註室內冷氣座位，品味正統皇家爪哇佳餚。', tag: '必吃美食' },
+                    { time: '15:00–17:00', title: 'Kempinski The Spa 頂級芳療', desc: '午後免出飯店淋雨，直接在館內享受結合歐洲與印尼草本技藝的奢華水療。', tag: '放鬆' },
+                    { time: '17:00–18:00', title: '行政酒廊 Happy Hour', desc: '最後一晚在酒廊悠閒小酌。', tag: '放鬆' },
+                    { time: '18:30–20:00', title: 'GI 商場晚餐與伴手禮最後採買', desc: '自由挑選各國美食，並至超市與 Alun Alun 補齊所有伴手禮。', tag: '室內' }
+                ]
+            },
+            {
+                day: 4,
+                title: 'Day 4｜1/11（週日）：悠閒退房・返台賦歸',
+                events: [
+                    { time: '上午', title: '悠閒早餐與辦理退房', desc: '把握最後上午整理戰利品，12:00 前退房。', tag: '放鬆' },
+                    { time: '前往機場', title: '雙保險動線（晴天 vs. 雨天備案）', desc: '晴天：高底盤專車提早出發；雨天積水備案：轉乘 BNI City 機場快線（46 分鐘直達航廈）。', tag: '雨季備案' },
+                    { time: '14:40–21:00', title: '長榮 BR238 返台（商務艙）', desc: '享專屬報到櫃檯、優先安檢通關與機場貴賓室候機，平安返抵桃園。', tag: '商務艙' }
+                ]
+            }
+        ];
+
+        let currentDay = 1;
+        let showAllDays = false;
+
+        function renderItinerary() {
+            const container = document.getElementById('itinerary-content');
+            const daysToRender = showAllDays ? itineraryData : itineraryData.filter(d => d.day === currentDay);
+
+            container.innerHTML = daysToRender.map(d => `
+                <div class="animate-fade-in">
+                    <h3 class="font-serif text-lg sm:text-xl font-bold text-forest mb-4 pl-2 border-l-4 border-terracotta">
+                        ${d.title}
+                    </h3>
+                    <div class="relative pl-5 sm:pl-7 space-y-4 before:content-[''] before:absolute before:left-[7px] sm:before:left-[11px] before:top-3 before:bottom-3 before:w-[2px] before:bg-wood/20">
+                        ${d.events.map(ev => `
+                            <div class="relative bg-white rounded-2xl sm:rounded-3xl p-4 sm:p-5 border border-wood/15 shadow-sm hover:shadow-card transition">
+                                <span class="absolute -left-[22px] sm:-left-[28px] top-6 w-3.5 h-3.5 rounded-full bg-paper border-2 border-forest"></span>
+                                <div class="flex flex-wrap items-center justify-between gap-2 mb-1.5">
+                                    <span class="font-serif font-bold text-terracotta text-sm sm:text-base">${ev.time}</span>
+                                    <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold ${
+                                        ev.tag.includes('備案') || ev.tag.includes('避雨') ? 'bg-terracottaLight text-terracotta' : 'bg-forestLight text-forest'
+                                    }">${ev.tag}</span>
+                                </div>
+                                <h4 class="font-bold text-ink text-sm sm:text-base mb-1">${ev.title}</h4>
+                                <p class="text-xs sm:text-sm text-inkSoft leading-relaxed">${ev.desc}</p>
+                            </div>
+                        `).join('')}
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        document.querySelectorAll('.day-tab').forEach(btn => {
+            btn.addEventListener('click', () => {
+                showAllDays = false;
+                document.getElementById('toggle-all-days').textContent = '展開全部行程';
+                currentDay = Number(btn.dataset.day);
+                document.querySelectorAll('.day-tab').forEach(b => {
+                    b.classList.remove('bg-forest', 'text-white', 'shadow-sm');
+                    b.classList.add('bg-white', 'text-inkSoft', 'border', 'border-wood/20');
+                });
+                btn.classList.add('bg-forest', 'text-white', 'shadow-sm');
+                btn.classList.remove('bg-white', 'text-inkSoft', 'border', 'border-wood/20');
+                renderItinerary();
+            });
+        });
+
+        document.getElementById('toggle-all-days').addEventListener('click', (e) => {
+            showAllDays = !showAllDays;
+            e.target.textContent = showAllDays ? '收合為單日瀏覽' : '展開全部行程';
+            renderItinerary();
+        });
+
+        // ===========================
+        // 3. 伴手禮分類篩選
+        // ===========================
+        const souvenirs = [
+            { cat: 'snack', badge: '鹹食零嘴', icon: '🫘', title: '天貝脆片 Keripik Tempe', desc: '發酵大豆切薄片炸得酥脆，帶淡淡蒜香與豆香，涮嘴又健康。' },
+            { cat: 'snack', badge: '鹹食零嘴', icon: '🥔', title: '樹薯脆片 Keripik Singkong', desc: '口感比洋芋片更硬脆有嚼勁，推薦海鹽、蒜香或巴東辣味。' },
+            { cat: 'snack', badge: '鹹食零嘴', icon: '🥜', title: '峇里島香酥花生 Kacang Kapri', desc: '顆粒飽滿、蒜香烘焙不油膩，長輩親友超愛的平價零嘴。' },
+            { cat: 'snack', badge: '鹹食零嘴', icon: '🍤', title: '蝦餅與魚餅 Kerupuk', desc: '超市可買到小包裝酥脆蝦餅或網狀魚餅，配茶下酒首選。' },
+            { cat: 'snack', badge: '鹹食零嘴', icon: '🍜', title: 'Enaak 脆麵 / 當地版 Indomie', desc: 'Enaak 鹹香雞汁脆麵；當地版炒麵口味豐富，香料包風味獨特。' },
+            { cat: 'coffee', badge: '咖啡與黑巧', icon: '☕', title: '印尼單品咖啡豆／濾掛', desc: '推薦蘇門答臘曼特寧、托拉查或加佑產區（Excelso / Kapal Api Easy Drip）。' },
+            { cat: 'coffee', badge: '咖啡與黑巧', icon: '🍫', title: '單一產區高純度黑巧克力', desc: '首推 Krakakoa、Monggo、Pipiltin Cocoa，海鹽、辣椒或 70%–85% 苦甜風味。' },
+            { cat: 'spice', badge: '料理香料', icon: '🍛', title: 'Bumbu 即時料理調理包', desc: 'Rendang 巴東燉肉、Nasi Goreng 炒飯、Soto 雞湯，在家重現南洋味。' },
+            { cat: 'spice', badge: '料理香料', icon: '🌶️', title: 'ABC 辣椒醬（Sambal）', desc: '印尼國民辣椒醬，鹹辣帶勁層次豐富，配炸物或白飯超搭。' },
+            { cat: 'craft', badge: '服飾居家', icon: '👘', title: '現代風蠟染 Batik 服飾', desc: '推薦 Sejauh Mata Memandang、Batik Keris、Danar Hadi，天然透氣剪裁俐落。' },
+            { cat: 'craft', badge: '服飾居家', icon: '🧣', title: '手工梭織布披肩 Tenun Ikat', desc: '天然植物染與立體織紋，適合冷氣房披肩或沙發蓋毯。' },
+            { cat: 'craft', badge: '服飾居家', icon: '🧺', title: '藤編餐墊收納籃 & 再生柚木餐具', desc: '重量輕、不怕摔，把南洋度假飯店的溫潤質感帶回家。' },
+            { cat: 'craft', badge: '服飾居家', icon: '🕯️', title: '天然草本香氛精油 & 護髮油', desc: 'Sensatia Botanicals、Klen & Kind 擴香精油，以及高 CP 值 Ellips 護髮膠囊。' },
+            { cat: 'craft', badge: '服飾居家', icon: '🍵', title: '手工陶瓷杯盤', desc: 'Gaya Ceramic、Jenggala 溫潤大地色與礦物釉色，自用送禮都很有儀式感。' }
+        ];
+
+        function renderSouvenirs(filter = 'all') {
+            const grid = document.getElementById('souvenir-grid');
+            const list = filter === 'all' ? souvenirs : souvenirs.filter(s => s.cat === filter);
+
+            grid.innerHTML = list.map(s => `
+                <div class="animate-fade-in bg-white rounded-3xl p-5 border border-wood/15 shadow-sm hover:shadow-card transition flex flex-col">
+                    <div class="flex items-center justify-between mb-3">
+                        <span class="text-2xl">${s.icon}</span>
+                        <span class="px-2.5 py-0.5 rounded-full bg-paperDark text-wood text-[11px] font-bold">${s.badge}</span>
+                    </div>
+                    <h4 class="font-bold text-forest text-sm sm:text-base mb-1.5">${s.title}</h4>
+                    <p class="text-xs sm:text-sm text-inkSoft leading-relaxed">${s.desc}</p>
+                </div>
+            `).join('');
+        }
+
+        document.querySelectorAll('.filter-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.filter-btn').forEach(b => {
+                    b.classList.remove('bg-forest', 'text-white');
+                    b.classList.add('bg-white', 'text-inkSoft', 'border', 'border-wood/20');
+                });
+                btn.classList.add('bg-forest', 'text-white');
+                btn.classList.remove('bg-white', 'text-inkSoft', 'border', 'border-wood/20');
+                renderSouvenirs(btn.dataset.filter);
+            });
+        });
+
+        // ===========================
+        // 4. 互動式隨手筆記（localStorage）
+        // ===========================
+        const MEMO_KEY = 'jakarta_2027_memos';
+
+        function showToast(msg) {
+            const toast = document.getElementById('toast');
+            toast.textContent = msg;
+            toast.classList.remove('opacity-0', 'pointer-events-none');
+            setTimeout(() => {
+                toast.classList.add('opacity-0', 'pointer-events-none');
+            }, 1800);
+        }
+
+        function renderMemos() {
+            const memos = JSON.parse(localStorage.getItem(MEMO_KEY) || '[]');
+            const list = document.getElementById('memo-list');
+            if (memos.length === 0) {
+                list.innerHTML = `<p class="text-sm text-inkSoft/60 italic pt-1">目前還沒有筆記，在上方輸入想記下的事情吧 ✍️</p>`;
+                return;
+            }
+            list.innerHTML = memos.map((m, i) => `
+                <div class="flex items-start justify-between gap-2 text-sm text-ink">
+                    <span>• ${m}</span>
+                    <button data-index="${i}" class="delete-memo text-inkSoft/60 hover:text-terracotta text-xs px-1.5 transition" title="刪除">✕</button>
+                </div>
+            `).join('');
+
+            list.querySelectorAll('.delete-memo').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const current = JSON.parse(localStorage.getItem(MEMO_KEY) || '[]');
+                    current.splice(Number(btn.dataset.index), 1);
+                    localStorage.setItem(MEMO_KEY, JSON.stringify(current));
+                    renderMemos();
+                });
+            });
+        }
+
+        document.getElementById('add-memo-btn').addEventListener('click', () => {
+            const input = document.getElementById('memo-input');
+            const text = input.value.trim();
+            if (!text) return;
+            const current = JSON.parse(localStorage.getItem(MEMO_KEY) || '[]');
+            current.unshift(text);
+            localStorage.setItem(MEMO_KEY, JSON.stringify(current));
+            input.value = '';
+            renderMemos();
+            showToast('筆記已儲存 ✓');
+        });
+
+        document.getElementById('memo-input').addEventListener('keypress', (e) => {
+            if (e.key === 'Enter') document.getElementById('add-memo-btn').click();
+        });
+
+        document.getElementById('clear-memos').addEventListener('click', () => {
+            localStorage.removeItem(MEMO_KEY);
+            renderMemos();
+            showToast('已清除全部筆記');
+        });
+
+        // 初始化
+        window.addEventListener('DOMContentLoaded', () => {
+            loadChecklist();
+            renderItinerary();
+            renderSouvenirs('all');
+            renderMemos();
+        });
+    </script>
+</body>
+</html>
